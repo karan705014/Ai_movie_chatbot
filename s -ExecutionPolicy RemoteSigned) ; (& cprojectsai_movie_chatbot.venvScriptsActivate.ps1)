@@ -1,0 +1,215 @@
+[33mcommit 78f965bf7ddf64f8dbc8bb6c79f457085afa55d3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sun Sep 27 11:18:58 2026 +0530
+
+    change the tag
+
+[33mcommit 65c1b4cef50c2e6465d8d0f50920cf6fc2bfcb44[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sun Sep 27 11:11:09 2026 +0530
+
+    change the tag
+
+[33mcommit 65895ad38ad628023aa8f110072b86301733903b[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sun Sep 27 10:40:42 2026 +0530
+
+    change the tag
+
+[33mcommit 23db23eefa54cff000a7e78b4668a1b406716f1f[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sun Sep 27 10:21:34 2026 +0530
+
+    change domain
+
+[33mcommit aabc9a25630f6086574107a3ee4ba76e441ce1b9[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 21:43:58 2026 +0530
+
+    Add movie search debugging
+
+[33mcommit 83f402ead039932902205f42add2373081a93536[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 21:30:31 2026 +0530
+
+    Add movie search debugging
+
+[33mcommit 00095dc5a5b5ea352b7886ebd6c5f4dca0a19587[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 20:51:01 2026 +0530
+
+    Add movie search debugging
+
+[33mcommit 3ae3a8f63650980e7d93cd3bf4082774a6cb835c[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 20:42:24 2026 +0530
+
+    fixing search button for mobile
+
+[33mcommit 944f987d38d0ffa2a9bd524c38e38a7b1f02ad35[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 20:12:37 2026 +0530
+
+    fixing search button for mobile
+
+[33mcommit 4ce8ec7066dd97e67cf2f9be512f7ac4990b61bf[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 20:08:16 2026 +0530
+
+    fixing search button for mobile
+
+[33mcommit a97322eaafccd6844c6a4dcefb36d1672da05daf[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 19:08:58 2026 +0530
+
+    fixing search button for mobile
+
+[33mcommit e6358137709065bd7b2e7210190e16354ad80ba9[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 17:50:02 2026 +0530
+
+    fixing search button for mobile
+
+[33mcommit a362b3021848cc39ec3329d947bd4db2ac5f3965[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 17:27:46 2026 +0530
+
+    fixing search button for mobile
+
+[33mcommit c925f7211612eb5a8e34f4bee81d5018e58f0586[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Sat Sep 12 17:17:49 2026 +0530
+
+    fixing search button for mobile
+
+[33mcommit 97878bcb9646fde5058508bc08a68f606cbf9d51[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 17:41:18 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit ebed1242cc76a41f6a2572fa50ab62b55f390177[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 16:12:54 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit 3a56f8707bf5cc342e81311373a7266ea30740cd[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 16:05:33 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit c42326369dea0d2c5bdfea64ba6f861ef8600f9e[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 15:52:06 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit 6f3df257d3c2e0fec5b217e220cee896ef80f6dd[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 15:22:08 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit f8eba89a9a8c0dd6a8df70368b6815183155d5f5[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 15:10:10 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit 1773fa97fc421974539f85d3664f7a8cf440e548[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 14:51:21 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit a68b7b6f56ccbbe30a1af265e92913c8f9453988[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 14:45:57 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit c7a23b435e7c40d6973dfd8d8745d534ab32cbf7[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 00:42:30 2026 +0530
+
+    Reduce Gunicorn workers for browser automation
+
+[33mcommit 212a19fa3d35f8862dbd6183d747e22e7814e8d9[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 00:33:23 2026 +0530
+
+    Install Chromium for SeleniumBase
+
+[33mcommit c8b1a05c24ba8a994c80a304aaef7bec0231dab0[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 00:20:11 2026 +0530
+
+    Fix SeleniumBase driver installation
+
+[33mcommit ce2a8522ca5297fa7ec6cd8b376c74dce678ef8a[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 00:14:53 2026 +0530
+
+    Install SeleniumBase ChromeDriver in Docker
+
+[33mcommit 34dd8b15265e14e8868a4fe355f4bcc1bccb227b[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Thu Sep 10 00:05:27 2026 +0530
+
+    Add SeleniumBase browser diagnostics
+
+[33mcommit 713811a179fc1fa5f1635d29eb89fa7c78306059[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 23:53:07 2026 +0530
+
+    Use SeleniumBase for final link extraction
+
+[33mcommit 7df8645208d99ddc7d22bcc241635ae861e8c7cd[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 23:18:28 2026 +0530
+
+    Add final link diagnostics
+
+[33mcommit 7a25afcb265e219ac7c2aa25ae3cdc1caad2e7b1[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 22:44:11 2026 +0530
+
+    Fix CORS settings for production
+
+[33mcommit 3ad22d3d662385d79578344308d552edd9e86b78[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 22:39:44 2026 +0530
+
+    Fix CORS configuration
+
+[33mcommit 64d304b7d69f61b99f69e5e006b83ce887e6c19b[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 22:18:15 2026 +0530
+
+    Fix frontend Tailwind dependencies
+
+[33mcommit ff0b83c9c248f8310569e727adbc30a80db3c964[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 22:04:45 2026 +0530
+
+    Configure frontend API URL for deployment
+
+[33mcommit be0e341ae9640502703ee4fb399e89037f3537ce[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 21:32:38 2026 +0530
+
+    Prepare project for production deployment
+
+[33mcommit dcbe04dce2d458c5136f28d3b0aed818e09b889d[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 14:05:20 2026 +0530
+
+    Initial commit for AI movie chatbot uv project
+
+[33mcommit 389255bb8fcd834674cdcfe481dcefb5489a1560[m
+Author: Karan Singh <aditya705014@gmail.com>
+Date:   Wed Sep 9 14:04:31 2026 +0530
+
+    Initial commit for AI movie chatbot uv project
